@@ -74,6 +74,9 @@ function PhotoCard({ photo, position, rotation, onClick, isHighlighted }) {
         }
 
         ref.current.scale.lerp(new THREE.Vector3(targetScale, targetScale, 1), delta * 12);
+
+        // Request re-render for demand frameloop
+        state.invalidate();
     });
 
     return (
@@ -171,13 +174,31 @@ function SearchBar({ onSearch, onCancel }) {
 
     const getPhotoName = (photo) => photo.src.split('/').pop().split('.')[0];
 
+    // Helper function to get pinyin initials for sorting
+    const getPinyinInitials = (name) => {
+        try {
+            return pinyin(name, { pattern: 'first', toneType: 'none', type: 'array' }).join('').toLowerCase();
+        } catch (e) {
+            return name.toLowerCase(); // Fallback to original name
+        }
+    };
+
+    // Sort by pinyin initials A-Z
+    const sortByPinyin = (photos) => {
+        return [...photos].sort((a, b) => {
+            const pinyinA = getPinyinInitials(getPhotoName(a));
+            const pinyinB = getPinyinInitials(getPhotoName(b));
+            return pinyinA.localeCompare(pinyinB);
+        });
+    };
+
     const filterPhotos = (val) => {
         if (!val.trim()) {
-            return [...photosData].sort((a, b) => getPhotoName(a).localeCompare(getPhotoName(b)));
+            return sortByPinyin(photosData);
         }
         const lowerVal = val.toLowerCase();
 
-        return photosData.filter(p => {
+        const filtered = photosData.filter(p => {
             const name = getPhotoName(p);
             const lowerName = name.toLowerCase();
 
@@ -190,12 +211,9 @@ function SearchBar({ onSearch, onCancel }) {
 
             // 3. Match Pinyin (Prefix only, as requested)
             try {
-                // Initials: "hjt" for "胡继韬"
                 const pinyinInitials = pinyin(name, { pattern: 'first', toneType: 'none', type: 'array' }).join('').toLowerCase();
-                // Full: "hujitao" for "胡继韬"
                 const pinyinFull = pinyin(name, { toneType: 'none', type: 'array' }).join('').toLowerCase();
 
-                // Check if query is a PREFIX of the pinyin
                 if (pinyinInitials.startsWith(lowerVal)) return true;
                 if (pinyinFull.startsWith(lowerVal)) return true;
             } catch (e) {
@@ -204,6 +222,9 @@ function SearchBar({ onSearch, onCancel }) {
 
             return false;
         });
+
+        // Always sort results by pinyin A-Z
+        return sortByPinyin(filtered);
     };
 
     const handleInput = (e) => {
@@ -490,10 +511,13 @@ function App() {
 
             <SearchBar onSearch={handleSearch} onCancel={handleCancelSearch} />
 
-            {/* Performance Optimization: Cap DPR */}
+            {/* Performance Optimization: Cap DPR, demand-based rendering, flat shading */}
             <Canvas
                 dpr={[1, 1.5]}
                 camera={{ position: [0, 0, cameraZ], fov: 50 }}
+                frameloop="demand"
+                flat
+                gl={{ antialias: false, powerPreference: 'high-performance' }}
             >
                 <ambientLight intensity={0.5} />
                 <Environment preset="city" />

@@ -1,344 +1,401 @@
 [
   {
     "id": 0,
-    "src": "/photos/trans/karen.webp",
+    "src": "/photos/karen.webp",
     "transSrc": "/photos/trans/karen.webp",
+    "downloadSrc": "/photos/download/karen.png",
     "alt": "karen"
   },
   {
     "id": 1,
-    "src": "/photos/trans/Nikita.webp",
+    "src": "/photos/Nikita.webp",
     "transSrc": "/photos/trans/Nikita.webp",
+    "downloadSrc": "/photos/download/Nikita.png",
     "alt": "Nikita"
   },
   {
     "id": 2,
-    "src": "/photos/trans/丁嘉仪.webp",
+    "src": "/photos/丁嘉仪.webp",
     "transSrc": "/photos/trans/丁嘉仪.webp",
+    "downloadSrc": "/photos/download/丁嘉仪.png",
     "alt": "丁嘉仪"
   },
   {
     "id": 3,
-    "src": "/photos/trans/俞金玲.webp",
+    "src": "/photos/俞金玲.webp",
     "transSrc": "/photos/trans/俞金玲.webp",
+    "downloadSrc": "/photos/download/俞金玲.png",
     "alt": "俞金玲"
   },
   {
     "id": 4,
-    "src": "/photos/trans/冉皓文.webp",
+    "src": "/photos/冉皓文.webp",
     "transSrc": "/photos/trans/冉皓文.webp",
+    "downloadSrc": "/photos/download/冉皓文.png",
     "alt": "冉皓文"
   },
   {
     "id": 5,
-    "src": "/photos/trans/刘凯恒.webp",
+    "src": "/photos/刘凯恒.webp",
     "transSrc": "/photos/trans/刘凯恒.webp",
+    "downloadSrc": "/photos/download/刘凯恒.png",
     "alt": "刘凯恒"
   },
   {
     "id": 6,
-    "src": "/photos/trans/刘畅.webp",
+    "src": "/photos/刘畅.webp",
     "transSrc": "/photos/trans/刘畅.webp",
+    "downloadSrc": "/photos/download/刘畅.png",
     "alt": "刘畅"
   },
   {
     "id": 7,
-    "src": "/photos/trans/刘銮宇.webp",
+    "src": "/photos/刘銮宇.webp",
     "transSrc": "/photos/trans/刘銮宇.webp",
+    "downloadSrc": "/photos/download/刘銮宇.png",
     "alt": "刘銮宇"
   },
   {
     "id": 8,
-    "src": "/photos/trans/单嘉莹.webp",
+    "src": "/photos/单嘉莹.webp",
     "transSrc": "/photos/trans/单嘉莹.webp",
+    "downloadSrc": "/photos/download/单嘉莹.png",
     "alt": "单嘉莹"
   },
   {
     "id": 9,
-    "src": "/photos/trans/南思妍.webp",
+    "src": "/photos/南思妍.webp",
     "transSrc": "/photos/trans/南思妍.webp",
+    "downloadSrc": "/photos/download/南思妍.png",
     "alt": "南思妍"
   },
   {
     "id": 10,
-    "src": "/photos/trans/吴昕鸿.webp",
+    "src": "/photos/吴昕鸿.webp",
     "transSrc": "/photos/trans/吴昕鸿.webp",
+    "downloadSrc": "/photos/download/吴昕鸿.png",
     "alt": "吴昕鸿"
   },
   {
     "id": 11,
-    "src": "/photos/trans/喻铃茜.webp",
+    "src": "/photos/喻铃茜.webp",
     "transSrc": "/photos/trans/喻铃茜.webp",
+    "downloadSrc": "/photos/download/喻铃茜.png",
     "alt": "喻铃茜"
   },
   {
     "id": 12,
-    "src": "/photos/trans/大伟.webp",
+    "src": "/photos/大伟.webp",
     "transSrc": "/photos/trans/大伟.webp",
+    "downloadSrc": "/photos/download/大伟.png",
     "alt": "大伟"
   },
   {
     "id": 13,
-    "src": "/photos/trans/姚树桓.webp",
+    "src": "/photos/姚树桓.webp",
     "transSrc": "/photos/trans/姚树桓.webp",
+    "downloadSrc": "/photos/download/姚树桓.png",
     "alt": "姚树桓"
   },
   {
     "id": 14,
-    "src": "/photos/trans/宋学宝.webp",
+    "src": "/photos/宋学宝.webp",
     "transSrc": "/photos/trans/宋学宝.webp",
+    "downloadSrc": "/photos/download/宋学宝.png",
     "alt": "宋学宝"
   },
   {
     "id": 15,
-    "src": "/photos/trans/徐子钦.webp",
+    "src": "/photos/徐子钦.webp",
     "transSrc": "/photos/trans/徐子钦.webp",
+    "downloadSrc": "/photos/download/徐子钦.png",
     "alt": "徐子钦"
   },
   {
     "id": 16,
-    "src": "/photos/trans/徐明弢.webp",
+    "src": "/photos/徐明弢.webp",
     "transSrc": "/photos/trans/徐明弢.webp",
+    "downloadSrc": "/photos/download/徐明弢.png",
     "alt": "徐明弢"
   },
   {
     "id": 17,
-    "src": "/photos/trans/方谷行.webp",
+    "src": "/photos/方谷行.webp",
     "transSrc": "/photos/trans/方谷行.webp",
+    "downloadSrc": "/photos/download/方谷行.png",
     "alt": "方谷行"
   },
   {
     "id": 18,
-    "src": "/photos/trans/李新越.webp",
+    "src": "/photos/李新越.webp",
     "transSrc": "/photos/trans/李新越.webp",
+    "downloadSrc": "/photos/download/李新越.png",
     "alt": "李新越"
   },
   {
     "id": 19,
-    "src": "/photos/trans/李雅慧.webp",
+    "src": "/photos/李雅慧.webp",
     "transSrc": "/photos/trans/李雅慧.webp",
+    "downloadSrc": "/photos/download/李雅慧.png",
     "alt": "李雅慧"
   },
   {
     "id": 20,
-    "src": "/photos/trans/杨子霖.webp",
+    "src": "/photos/杨子霖.webp",
     "transSrc": "/photos/trans/杨子霖.webp",
+    "downloadSrc": "/photos/download/杨子霖.png",
     "alt": "杨子霖"
   },
   {
     "id": 21,
-    "src": "/photos/trans/林仕轩.webp",
+    "src": "/photos/林仕轩.webp",
     "transSrc": "/photos/trans/林仕轩.webp",
+    "downloadSrc": "/photos/download/林仕轩.png",
     "alt": "林仕轩"
   },
   {
     "id": 22,
-    "src": "/photos/trans/林嘉淇.webp",
+    "src": "/photos/林嘉淇.webp",
     "transSrc": "/photos/trans/林嘉淇.webp",
+    "downloadSrc": "/photos/download/林嘉淇.png",
     "alt": "林嘉淇"
   },
   {
     "id": 23,
-    "src": "/photos/trans/梁胤峰.webp",
+    "src": "/photos/梁胤峰.webp",
     "transSrc": "/photos/trans/梁胤峰.webp",
+    "downloadSrc": "/photos/download/梁胤峰.png",
     "alt": "梁胤峰"
   },
   {
     "id": 24,
-    "src": "/photos/trans/段妍菁.webp",
+    "src": "/photos/段妍菁.webp",
     "transSrc": "/photos/trans/段妍菁.webp",
+    "downloadSrc": "/photos/download/段妍菁.png",
     "alt": "段妍菁"
   },
   {
     "id": 25,
-    "src": "/photos/trans/池勇廷.webp",
+    "src": "/photos/池勇廷.webp",
     "transSrc": "/photos/trans/池勇廷.webp",
+    "downloadSrc": "/photos/download/池勇廷.png",
     "alt": "池勇廷"
   },
   {
     "id": 26,
-    "src": "/photos/trans/汪亦静.webp",
+    "src": "/photos/汪亦静.webp",
     "transSrc": "/photos/trans/汪亦静.webp",
+    "downloadSrc": "/photos/download/汪亦静.png",
     "alt": "汪亦静"
   },
   {
     "id": 27,
-    "src": "/photos/trans/洪梓彬.webp",
+    "src": "/photos/洪梓彬.webp",
     "transSrc": "/photos/trans/洪梓彬.webp",
+    "downloadSrc": "/photos/download/洪梓彬.png",
     "alt": "洪梓彬"
   },
   {
     "id": 28,
-    "src": "/photos/trans/王丽琳.webp",
+    "src": "/photos/王丽琳.webp",
     "transSrc": "/photos/trans/王丽琳.webp",
+    "downloadSrc": "/photos/download/王丽琳.png",
     "alt": "王丽琳"
   },
   {
     "id": 29,
-    "src": "/photos/trans/王乙婷1.webp",
+    "src": "/photos/王乙婷1.webp",
     "transSrc": "/photos/trans/王乙婷1.webp",
+    "downloadSrc": "/photos/download/王乙婷1.png",
     "alt": "王乙婷1"
   },
   {
     "id": 30,
-    "src": "/photos/trans/王子健.webp",
+    "src": "/photos/王子健.webp",
     "transSrc": "/photos/trans/王子健.webp",
+    "downloadSrc": "/photos/download/王子健.png",
     "alt": "王子健"
   },
   {
     "id": 31,
-    "src": "/photos/trans/王怡纯.webp",
+    "src": "/photos/王怡纯.webp",
     "transSrc": "/photos/trans/王怡纯.webp",
+    "downloadSrc": "/photos/download/王怡纯.png",
     "alt": "王怡纯"
   },
   {
     "id": 32,
-    "src": "/photos/trans/王擎宇.webp",
+    "src": "/photos/王擎宇.webp",
     "transSrc": "/photos/trans/王擎宇.webp",
+    "downloadSrc": "/photos/download/王擎宇.png",
     "alt": "王擎宇"
   },
   {
     "id": 33,
-    "src": "/photos/trans/王星.webp",
+    "src": "/photos/王星.webp",
     "transSrc": "/photos/trans/王星.webp",
+    "downloadSrc": "/photos/download/王星.png",
     "alt": "王星"
   },
   {
     "id": 34,
-    "src": "/photos/trans/王梓昱.webp",
+    "src": "/photos/王梓昱.webp",
     "transSrc": "/photos/trans/王梓昱.webp",
+    "downloadSrc": "/photos/download/王梓昱.png",
     "alt": "王梓昱"
   },
   {
     "id": 35,
-    "src": "/photos/trans/王清华.webp",
+    "src": "/photos/王清华.webp",
     "transSrc": "/photos/trans/王清华.webp",
+    "downloadSrc": "/photos/download/王清华.png",
     "alt": "王清华"
   },
   {
     "id": 36,
-    "src": "/photos/trans/王齐煊.webp",
+    "src": "/photos/王齐煊.webp",
     "transSrc": "/photos/trans/王齐煊.webp",
+    "downloadSrc": "/photos/download/王齐煊.png",
     "alt": "王齐煊"
   },
   {
     "id": 37,
-    "src": "/photos/trans/胡继韬.webp",
+    "src": "/photos/胡继韬.webp",
     "transSrc": "/photos/trans/胡继韬.webp",
+    "downloadSrc": "/photos/download/胡继韬.png",
     "alt": "胡继韬"
   },
   {
     "id": 38,
-    "src": "/photos/trans/艾伟再力.webp",
+    "src": "/photos/艾伟再力.webp",
     "transSrc": "/photos/trans/艾伟再力.webp",
+    "downloadSrc": "/photos/download/艾伟再力.png",
     "alt": "艾伟再力"
   },
   {
     "id": 39,
-    "src": "/photos/trans/范晓雨.webp",
+    "src": "/photos/范晓雨.webp",
     "transSrc": "/photos/trans/范晓雨.webp",
+    "downloadSrc": "/photos/download/范晓雨.png",
     "alt": "范晓雨"
   },
   {
     "id": 40,
-    "src": "/photos/trans/葛嘉成.webp",
+    "src": "/photos/葛嘉成.webp",
     "transSrc": "/photos/trans/葛嘉成.webp",
+    "downloadSrc": "/photos/download/葛嘉成.png",
     "alt": "葛嘉成"
   },
   {
     "id": 41,
-    "src": "/photos/trans/蒙开颜.webp",
+    "src": "/photos/蒙开颜.webp",
     "transSrc": "/photos/trans/蒙开颜.webp",
+    "downloadSrc": "/photos/download/蒙开颜.png",
     "alt": "蒙开颜"
   },
   {
     "id": 42,
-    "src": "/photos/trans/蔡笑盈.webp",
+    "src": "/photos/蔡笑盈.webp",
     "transSrc": "/photos/trans/蔡笑盈.webp",
+    "downloadSrc": "/photos/download/蔡笑盈.png",
     "alt": "蔡笑盈"
   },
   {
     "id": 43,
-    "src": "/photos/trans/辛笑怡.webp",
+    "src": "/photos/辛笑怡.webp",
     "transSrc": "/photos/trans/辛笑怡.webp",
+    "downloadSrc": "/photos/download/辛笑怡.png",
     "alt": "辛笑怡"
   },
   {
     "id": 44,
-    "src": "/photos/trans/邵杭奕.webp",
+    "src": "/photos/邵杭奕.webp",
     "transSrc": "/photos/trans/邵杭奕.webp",
+    "downloadSrc": "/photos/download/邵杭奕.png",
     "alt": "邵杭奕"
   },
   {
     "id": 45,
-    "src": "/photos/trans/阳冰茜.webp",
+    "src": "/photos/阳冰茜.webp",
     "transSrc": "/photos/trans/阳冰茜.webp",
+    "downloadSrc": "/photos/download/阳冰茜.png",
     "alt": "阳冰茜"
   },
   {
     "id": 46,
-    "src": "/photos/trans/陆可欣.webp",
+    "src": "/photos/陆可欣.webp",
     "transSrc": "/photos/trans/陆可欣.webp",
+    "downloadSrc": "/photos/download/陆可欣.png",
     "alt": "陆可欣"
   },
   {
     "id": 47,
-    "src": "/photos/trans/陈劲.webp",
+    "src": "/photos/陈劲.webp",
     "transSrc": "/photos/trans/陈劲.webp",
+    "downloadSrc": "/photos/download/陈劲.png",
     "alt": "陈劲"
   },
   {
     "id": 48,
-    "src": "/photos/trans/陈泳.webp",
+    "src": "/photos/陈泳.webp",
     "transSrc": "/photos/trans/陈泳.webp",
+    "downloadSrc": "/photos/download/陈泳.png",
     "alt": "陈泳"
   },
   {
     "id": 49,
-    "src": "/photos/trans/陈泽铭.webp",
+    "src": "/photos/陈泽铭.webp",
     "transSrc": "/photos/trans/陈泽铭.webp",
+    "downloadSrc": "/photos/download/陈泽铭.png",
     "alt": "陈泽铭"
   },
   {
     "id": 50,
-    "src": "/photos/trans/陈鑫宇.webp",
+    "src": "/photos/陈鑫宇.webp",
     "transSrc": "/photos/trans/陈鑫宇.webp",
+    "downloadSrc": "/photos/download/陈鑫宇.png",
     "alt": "陈鑫宇"
   },
   {
     "id": 51,
-    "src": "/photos/trans/雷冰熙.webp",
+    "src": "/photos/雷冰熙.webp",
     "transSrc": "/photos/trans/雷冰熙.webp",
+    "downloadSrc": "/photos/download/雷冰熙.png",
     "alt": "雷冰熙"
   },
   {
     "id": 52,
-    "src": "/photos/trans/韦路易.webp",
+    "src": "/photos/韦路易.webp",
     "transSrc": "/photos/trans/韦路易.webp",
+    "downloadSrc": "/photos/download/韦路易.png",
     "alt": "韦路易"
   },
   {
     "id": 53,
-    "src": "/photos/trans/韩翊.webp",
+    "src": "/photos/韩翊.webp",
     "transSrc": "/photos/trans/韩翊.webp",
+    "downloadSrc": "/photos/download/韩翊.png",
     "alt": "韩翊"
   },
   {
     "id": 54,
-    "src": "/photos/trans/高祥宇.webp",
+    "src": "/photos/高祥宇.webp",
     "transSrc": "/photos/trans/高祥宇.webp",
+    "downloadSrc": "/photos/download/高祥宇.png",
     "alt": "高祥宇"
   },
   {
     "id": 55,
-    "src": "/photos/trans/黄世杰.webp",
+    "src": "/photos/黄世杰.webp",
     "transSrc": "/photos/trans/黄世杰.webp",
+    "downloadSrc": "/photos/download/黄世杰.png",
     "alt": "黄世杰"
   },
   {
     "id": 56,
-    "src": "/photos/trans/黄安雯.webp",
+    "src": "/photos/黄安雯.webp",
     "transSrc": "/photos/trans/黄安雯.webp",
+    "downloadSrc": "/photos/download/黄安雯.png",
     "alt": "黄安雯"
   }
 ]
