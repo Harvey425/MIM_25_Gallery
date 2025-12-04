@@ -5,6 +5,7 @@ import * as THREE from 'three';
 import { motion, AnimatePresence } from 'framer-motion';
 import './App.css';
 import photosData from './photos.json';
+import { pinyin } from 'pinyin-pro';
 
 import { useProgress } from '@react-three/drei';
 
@@ -175,11 +176,32 @@ function SearchBar({ onSearch, onCancel }) {
             return [...photosData].sort((a, b) => getPhotoName(a).localeCompare(getPhotoName(b)));
         }
         const lowerVal = val.toLowerCase();
+
         return photosData.filter(p => {
-            const name = getPhotoName(p).toLowerCase();
-            if (name.includes(lowerVal)) return true;
-            const photoAliases = aliases[name];
+            const name = getPhotoName(p);
+            const lowerName = name.toLowerCase();
+
+            // 1. Match Name (Substring)
+            if (lowerName.includes(lowerVal)) return true;
+
+            // 2. Match Aliases (Substring)
+            const photoAliases = aliases[lowerName];
             if (photoAliases && photoAliases.some(alias => alias.includes(lowerVal))) return true;
+
+            // 3. Match Pinyin (Prefix only, as requested)
+            try {
+                // Initials: "hjt" for "胡继韬"
+                const pinyinInitials = pinyin(name, { pattern: 'first', toneType: 'none', type: 'array' }).join('').toLowerCase();
+                // Full: "hujitao" for "胡继韬"
+                const pinyinFull = pinyin(name, { toneType: 'none', type: 'array' }).join('').toLowerCase();
+
+                // Check if query is a PREFIX of the pinyin
+                if (pinyinInitials.startsWith(lowerVal)) return true;
+                if (pinyinFull.startsWith(lowerVal)) return true;
+            } catch (e) {
+                // Ignore pinyin errors
+            }
+
             return false;
         });
     };
